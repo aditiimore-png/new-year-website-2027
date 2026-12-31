@@ -1,19 +1,18 @@
 
 
+
 # Build stage
-FROM maven:3.9-eclipse-temurin-27 AS build
+FROM maven:3.9.13-eclipse-temurin-21 AS build
 
 WORKDIR /app
 
-# Copy Maven project files
 COPY pom.xml .
 COPY src ./src
 
-# Build Spring Boot application
 RUN mvn clean package -DskipTests
 
 # Run stage
-FROM eclipse-temurin:27-jre
+FROM eclipse-temurin:21-jre
 
 WORKDIR /app
 
