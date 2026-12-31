@@ -1,0 +1,168 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>New Year 2027 Surprise ❤️</title>
+
+    <link rel="stylesheet" href="/css/style.css?v=2">
+    
+</head>
+
+<body>
+
+    <!-- PAGE 1: INVITATION -->
+
+    <div id="invite" class="page">
+
+        <h4>YOU ARE INVITED FOR UNLIMITED ROASTING😎</h4>
+
+        <h1>
+            One more year of tolerating each other…😮‍💨 
+            
+        </h1>
+
+        <p>
+            "Get ready for another year of unlimited bakchodi, 
+             stupid jokes and unforgettable memories!"
+        </p>
+
+        <button onclick="startCountdown()">
+            WAIT… OUR MADNESS IS NOT OVER YET! 🎉
+        </button>
+
+        <p>With Love ❤️</p>
+
+    </div>
+
+
+    <!-- PAGE 2: COUNTDOWN -->
+
+    <div id="countdown" class="page" style="display:none;">
+
+        <h1>2027 is Coming! 🎉</h1>
+
+        <h2 id="timer">10</h2>
+
+        <p>"Get ready for another year of unlimited bakchodi, stupid jokes and unforgettable memories aani khup sare vadan!"</p>
+
+    </div>
+
+
+    <!-- PAGE 3: NEW YEAR GREETING -->
+
+    <section id="page3" class="page" style="display:none;">
+
+        <p>IT'S MIDNIGHT! ✨</p>
+
+        <h1>Happy New Year 2027! 🎉</h1>
+
+        <h2 id="recipient">इकडचा ग्रुप 🫶🏻</h2>
+
+        <p class="message">
+            "To the people who turned ordinary days into unforgettable memories, normal conversations into comedy shows and every picture into a meme!"
+
+            "May our friendship stay as crazy as it is today. ❤️"
+        </p>
+
+       <!--  <p>With lots of love ❤️</p> --> 
+
+        <button onclick="showPage4()">
+            Let's Revisit Our Madness →
+        </button>
+
+    </section>
+
+
+    <!-- PAGE 4: MEMORIES GALLERY -->
+
+    
+<!-- PAGE 4: MEMORIES GALLERY -->
+
+<section id="page4" class="page" style="display:none;">
+
+    <h1>Our sticker katta😂 </h1>
+
+    <p>Every ugly memories we don't know we needed</p>
+
+    <div class="polaroid">
+
+        <!-- Only ONE image -->
+        <img
+            id="memoryImage"
+            src="/images/images/piyush.png"
+            alt="Every adventure starts with his plan… whether it actually happens is another story! 😂"
+        >
+
+        <!-- Only ONE caption -->
+        <h3 id="photoCaption"></h3>
+
+    </div>
+
+    <div class="gallery-buttons">
+
+        <button type="button" onclick="previousPhoto()">
+            ← Previous
+        </button>
+
+        <button type="button" onclick="nextPhoto()">
+            Next →
+        </button>
+
+    </div>
+
+    <button type="button" onclick="showPage5()">
+        Continue to Wishes →
+    </button>
+
+</section>
+
+
+
+    <!-- PAGE 5: FOUR WISHES -->
+
+    <section id="page5" class="page" style="display:none;">
+
+        <h1>Four Wishes for Your 2027 ✨</h1>
+
+        <p>"Pop each balloon to reveal a special wish!"</p>
+
+        <div class="balloon-container">
+
+            <button class="balloon" onclick="popBalloon(0)">
+                🎈
+            </button>
+
+            <button class="balloon" onclick="popBalloon(1)">
+                🎈
+            </button>
+
+            <button class="balloon" onclick="popBalloon(2)">
+                🎈
+            </button>
+
+            <button class="balloon" onclick="popBalloon(3)">
+                🎈
+            </button>
+
+        </div>
+
+        <div id="wishMessage">
+            Click a balloon 🎈
+        </div>
+
+        <div id="celebration"></div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT FILE -->
+    
+    <script src="/js/script.js"></script>
+
+</body>
+</html>
